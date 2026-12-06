@@ -2,7 +2,7 @@
 
 Companion code for the book **AI Guardrails: The Production Safety Handbook** by Mauro Tommasi.
 
-The book's core claim, in one sentence: a guardrail on the prompt is not a guardrail on the system. Safety lives in sixteen controls arranged in four layers around the model: input, tool and action, output, and governance. This repository holds the code that identifies which of those controls apply to a given piece of content, and why.
+The book's core claim, in one sentence: a guardrail on the prompt is not a guardrail on the system. Safety lives in sixteen controls arranged in four layers around the model (input, tool and action, output, and governance), plus an outer ring of platform controls for production and regulated environments like banks: model pinning, cost breakers, residency, corpus integrity, a kill switch, and the machinery that guards the guards. This repository holds the code that identifies which of those controls apply to a given piece of content, and why.
 
 ## What is here
 
